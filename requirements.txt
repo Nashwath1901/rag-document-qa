@@ -1,0 +1,6 @@
+streamlit>=1.30
+pypdf>=4.0
+sentence-transformers>=2.5
+chromadb>=0.4.22
+anthropic>=0.25
+python-dotenv>=1.0

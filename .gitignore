@@ -1,0 +1,18 @@
+# Environment / secrets
+.env
+
+# Vector store (generated locally)
+vector_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
